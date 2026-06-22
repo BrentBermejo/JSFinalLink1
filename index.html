@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple interactive website</title>
+</head>
+<body>
+
+    <h1>Interactive Example</h1>
+    <h3>Section 1 Lessons</h3>
+
+    <!--Alert Section-->
+    <button id="menuButton">Toggle Menu</button>
+
+    <!--Toggle Section-->
+    <ul id="menu" style="display: none;">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!--Alert Section-->
+    <button class="alertButton" id="alertButton">Show Alert</button>
+
+    <!--Increment and Decrement Section-->
+    <button id="increment" type="button">Increment Counter</button>
+    <button id="decrement" type="button">Decrement Counter</button>
+    <button id="resetCounterBtn" type="reset">Reset Counter</button>
+
+    <p>Counter : <span id="counter">0</span></p>
+
+
+
+ 
+    <!--Form input Section-->
+    <form action="">
+        <label for="username">Enter your name: </label>
+        <input type="text" id="username" placeholder="Your name">
+        <button id="greetButton" type="button">Greet Me</button>
+        <button id="clearButton" type="button">Clear</button>
+    </form>
+
+    <p id="greetingMessage"></p>
+
+    <button id="addParagraphButton">Add a paragraph</button>
+    <button id="clearText">Clear Paragraph</button>
+
+    <br>
+    <br>
+
+    <div id="paragraphContainer"></div>
+
+
+    <button id="reloadPage" type="reset">Reload Page</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
